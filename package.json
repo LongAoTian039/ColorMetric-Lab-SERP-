@@ -1,0 +1,30 @@
+{
+  "name": "ndfx-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vite build",
+    "build:docker": "vite build --mode docker",
+    "build:dockercloud": "vite build --mode dockercloud",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "crypto-js": "4.2.0",
+    "vue": "3.5.25",
+    "vue-router": "4.6.3"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^22",
+    "@vitejs/plugin-vue": "5.2.4",
+    "typescript": "5.9.3",
+    "vite": "^6.4.1",
+    "vue-tsc": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
